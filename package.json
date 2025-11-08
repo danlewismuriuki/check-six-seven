@@ -1,0 +1,35 @@
+{
+"name": "six-seven",
+  "version": "1.0.0",
+  "description": "Check if a number is 6 or 7 (CLI & Library)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "check-six-seven": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["number", "check", "validator", "cli", "typescript"],
+  "author": "Dan Lewis Muriuki (https://github.com/danlewismuriuki)",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
